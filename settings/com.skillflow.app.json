@@ -9,7 +9,7 @@
     "start_page": "",
     "user_agent": "",
     "update_notice": "",
-    "pull_to_refresh": 0,
+    "pull_to_refresh": 1,
     "zoom": 0,
     "scrollbar": 0,
     "cache": 1,
