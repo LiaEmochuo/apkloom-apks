@@ -25,5 +25,9 @@
     "back_behaviour": "history",
     "orientation": "auto",
     "custom_css": "",
-    "custom_js": ""
+    "custom_js": "",
+    "update": {
+        "version_code": 1,
+        "apk_url": "https:\/\/github.com\/LiaEmochuo\/apkloom-apks\/releases\/download\/build-81aae64ab3fb3db4\/Potenzee-1.apk"
+    }
 }
